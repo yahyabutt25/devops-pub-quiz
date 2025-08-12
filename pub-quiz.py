@@ -4,14 +4,19 @@ print("Welcome to the Pub Quiz!")
 # List of questions, options, and answers
 quiz_questions = [
     {
-        "question": "What is the capital of France?",
-        "options": ["A) London", "B) Paris", "C) Berlin", "D) Madrid"],
+        "question": "What is the name Elon Musks EV Company?",
+        "options": ["A) Tazer", "B) Tesla", "C) Tempeh", "D) Tester"],
         "answer": "B"
     },
     {
         "question": "What is 2 + 2?",
         "options": ["A) 3", "B) 4", "C) 5", "D) 22"],
         "answer": "B"
+    },
+{
+        "question": "What is the latest season of South Park?",
+        "options": ["A) 3", "B) 14", "C) 23", "D) 27"],
+        "answer": "D"
     },
     # Learners can add more questions here following the same structure
 ]
